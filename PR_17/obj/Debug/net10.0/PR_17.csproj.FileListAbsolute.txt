@@ -1,0 +1,15 @@
+C:\Users\maximillion\source\repos\PR_17\bin\Debug\net10.0\PR_17.exe
+C:\Users\maximillion\source\repos\PR_17\bin\Debug\net10.0\PR_17.deps.json
+C:\Users\maximillion\source\repos\PR_17\bin\Debug\net10.0\PR_17.runtimeconfig.json
+C:\Users\maximillion\source\repos\PR_17\bin\Debug\net10.0\PR_17.dll
+C:\Users\maximillion\source\repos\PR_17\bin\Debug\net10.0\PR_17.pdb
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\PR_17.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\PR_17.AssemblyInfoInputs.cache
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\PR_17.AssemblyInfo.cs
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\PR_17.csproj.CoreCompileInputs.cache
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\PR_17.dll
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\refint\PR_17.dll
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\PR_17.pdb
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\PR_17.genruntimeconfig.cache
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\ref\PR_17.dll
+C:\Users\maximillion\source\repos\PR_17\obj\Debug\net10.0\PR_17.csproj.Up2Date
